@@ -266,7 +266,7 @@ export default function Form() {
     try {
       // Gửi text đến Google Apps Script
       const response = await postText(
-        'https://script.google.com/macros/s/AKfycbwmnO4Bhc3ufYSY4gjjEZY6l6icaLYVVbKFt2ewI3VGJ8vebSl6ZKmvILbf_pyT60z1/exec',
+        'https://script.google.com/macros/s/AKfycbzotCxpCCk-dS_Ovo7of2iO4anZ-m4EcmoX6UkjQw2kQ3JPxT1ebDM6-X_V4oTNznv2/exec',
         latestChatGPTMessage.text
       );
 
